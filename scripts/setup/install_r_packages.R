@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : rtk_nrtk_tnbc
+# File        : scripts/setup/install_r_packages.R
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 # Create R package installation script
 #!/usr/bin/env Rscript
 # Install all required R packages

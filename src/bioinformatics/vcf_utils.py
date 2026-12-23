@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : rtk_nrtk_tnbc
+# File        : src/bioinformatics/vcf_utils.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """
 VCF utilities for RTK-NRTK project
 """
