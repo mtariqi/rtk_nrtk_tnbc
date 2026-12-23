@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : rtk_nrtk_tnbc
+# File        : scripts/verify_tcga.R
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 # Create a clean script
 #!/usr/bin/env Rscript
 # Verify TCGAbiolinks installation and test data access

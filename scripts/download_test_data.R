@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : rtk_nrtk_tnbc
+# File        : scripts/download_test_data.R
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 # Clean download test script
 #!/usr/bin/env Rscript
 # Download a small subset of TCGA-BRCA data for testing
